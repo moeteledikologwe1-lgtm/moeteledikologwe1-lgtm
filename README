@@ -1,167 +1,145 @@
-# Leander Kologwe
+# Leander Kologwe  
 ### AI Engineer · Full-Stack Developer · First-Class Graduate
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leander%20Kologwe-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-LeKologwe-181717?style=flat-square&logo=github)](https://github.com)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail)](mailto:leander@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel)](https://example.com)
-
----
-
-## Table of Contents
-- [Education](#education)
-- [Profile](#profile)
-- [Professional Expertise](#professional-expertise)
-- [Focus Areas](#focus-areas)
-- [Technical Stack](#technical-stack)
-- [Current Initiatives](#current-initiatives)
-- [Featured Projects](#featured-projects)
-- [GitHub Analytics](#github-analytics)
-- [Contact](#contact)
-
----
-
-## Education
-
-| Degree | Institution | Status |
-|--------|-------------|--------|
-| BSc (Hons) Computer Science / AI Engineering | *(Your University)* | First-Class Honours — Completed |
+<p align="left">
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Leander%20Kologwe-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-LeKologwe-181717?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:leander@example.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" /></a>
+  <a href="https://example.com"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel" /></a>
+</p>
 
 ---
 
 ## Profile
 
-AI Engineer and Full-Stack Developer operating at the genuine frontier of intelligent systems. Academic foundation forged to First-Class Honours standard — a distinction that reflects not just technical ability, but the depth of thinking required to build AI that actually works in the real world.
+AI Engineer and Full-Stack Developer focused on designing and deploying production-grade intelligent systems.
 
-Background spans the complete software lifecycle: from training and fine-tuning machine learning models to deploying production-grade full-stack applications that put those models to work. This is not a hybrid of two disciplines loosely stitched together — it is a unified engineering practice built around one conviction: that the most powerful AI products are built by engineers who understand both the intelligence and the system around it.
+First-Class Honours graduate with a strong foundation across machine learning, distributed systems, and full-stack engineering. Operates across the full lifecycle — from model design and fine-tuning to scalable deployment and user-facing applications.
 
-Currently building under the banner of **Actual AI** — real intelligent systems, rigorously engineered, production-ready, and built to solve problems that matter.
+This is a unified engineering discipline, not a hybrid skillset — building systems where intelligence and infrastructure are engineered together.
 
-**Core Competencies:** AI/ML Engineering · Full-Stack Development · LLM Systems · Model Fine-Tuning · MLOps · API Design · Agent Frameworks
+**Core Competencies**  
+AI/ML Engineering · LLM Systems · Full-Stack Development · MLOps · API Design · Agent Architectures
 
 ---
 
-## Professional Expertise
+## Education
+
+| Degree | Institution | Result |
+|--------|------------|--------|
+| BSc (Hons) Computer Science / AI Engineering | *(Your University)* | First-Class Honours |
+
+---
+
+## Expertise
 
 ### Artificial Intelligence & Machine Learning
 
-| Domain | Expertise |
-|--------|-----------|
-| Deep Learning & Model Architecture | Design and training of neural networks for classification, generation, and reasoning tasks |
-| Large Language Models | Fine-tuning, prompt engineering, RAG pipelines, and LLM-powered application development |
-| Computer Vision | Image recognition, object detection, and vision-language model integration |
-| Natural Language Processing | Text classification, entity recognition, semantic search, and embedding systems |
-| AI Agents & Orchestration | Multi-agent frameworks, tool-use systems, and autonomous workflow design |
-| Model Evaluation & MLOps | Benchmarking, inference optimization, deployment pipelines, and production monitoring |
+- **Deep Learning** — Neural network design, training, and optimization  
+- **LLMs** — Fine-tuning, RAG pipelines, prompt systems, evaluation  
+- **NLP Systems** — Semantic search, embeddings, classification  
+- **Computer Vision** — Detection, recognition, multimodal integration  
+- **AI Agents** — Tool-use systems, orchestration, autonomous workflows  
+- **MLOps** — Deployment pipelines, monitoring, inference optimization  
 
 ### Full-Stack Engineering
 
-| Domain | Expertise |
-|--------|-----------|
-| Backend Development | RESTful and GraphQL API design, server architecture, authentication, and business logic |
-| Frontend Development | Responsive, performant user interfaces that meet the quality of the systems behind them |
-| Database Systems | Relational and NoSQL database design, query optimization, and data modeling |
-| Cloud & Infrastructure | Containerized deployments, CI/CD pipelines, and scalable cloud-native architecture |
-| AI Integration | Embedding AI capabilities into production applications end-to-end |
+- **Backend** — REST/GraphQL APIs, authentication, scalable services  
+- **Frontend** — High-performance, responsive interfaces  
+- **Databases** — Relational & NoSQL design, query optimization  
+- **Cloud** — Containerization, CI/CD, distributed infrastructure  
+- **AI Integration** — End-to-end embedding of intelligence into products  
 
 ---
 
 ## Focus Areas
 
-| Field | Focus |
-|-------|-------|
-| AI Engineering | Model training, fine-tuning, evaluation, and deployment on real infrastructure |
-| LLM Systems | RAG architectures, agent design, tool-calling, and LLM-native application patterns |
-| Full-Stack Development | End-to-end application development from schema design to polished UI |
-| MLOps & Deployment | Serving models at scale, monitoring drift, and maintaining production AI systems |
-| Applied AI Research | Practical research in agent behavior, model alignment, and emergent capabilities |
+- **AI Engineering** — Training, fine-tuning, and deploying models  
+- **LLM Systems** — RAG, agents, tool-calling architectures  
+- **Full-Stack Systems** — End-to-end application ownership  
+- **MLOps** — Scalable, reliable production AI  
+- **Applied Research** — Model behavior, alignment, system performance  
 
 ### Domain Applications
 
-**FinTech:** Predictive models, intelligent fraud detection, and AI-powered financial analytics
-
-**HealthTech:** Diagnostic assistance systems, NLP for clinical text, and personalized health intelligence
-
-**EdTech:** Adaptive learning systems, intelligent tutoring, and AI-driven student engagement analytics
-
-**Developer Tooling:** AI-native tools that make engineers more effective — code assistants, automated review, and intelligent debugging
+- **FinTech** — Fraud detection, predictive analytics  
+- **HealthTech** — Clinical NLP, diagnostic systems  
+- **EdTech** — Adaptive learning, intelligent tutoring  
+- **Developer Tooling** — AI-assisted engineering systems  
 
 ---
 
 ## Technical Stack
 
-**Languages**
+**Languages**  
+Python · TypeScript · JavaScript · Java · C++ · SQL · Bash  
 
-Python · JavaScript · TypeScript · Java · C++ · SQL · Bash
+**AI/ML**  
+PyTorch · TensorFlow · Transformers · LangChain · LlamaIndex · scikit-learn · FAISS  
 
-**AI/ML Frameworks**
+**Backend & Frontend**  
+FastAPI · Node.js · Django · Express · React · Next.js · Tailwind  
 
-PyTorch · TensorFlow · Hugging Face Transformers · LangChain · LlamaIndex · OpenAI SDK · scikit-learn · FAISS · ChromaDB
+**Databases**  
+PostgreSQL · MongoDB · Redis · MySQL · Pinecone · Supabase  
 
-**Full-Stack Frameworks**
+**Cloud & Infrastructure**  
+AWS · GCP · Docker · Kubernetes · GitHub Actions · Vercel  
 
-React · Next.js · Node.js · FastAPI · Django · Express · Tailwind CSS
-
-**Databases**
-
-PostgreSQL · MongoDB · MySQL · Redis · Pinecone · Supabase · Firebase
-
-**Cloud & Infrastructure**
-
-AWS · Google Cloud · Docker · Kubernetes · GitHub Actions · Vercel · Nginx
-
-**Tools & Platforms**
-
-Git · Jupyter · Weights & Biases · MLflow · Postman · Linux · VS Code
+**Tooling**  
+Git · Linux · Jupyter · MLflow · Weights & Biases · Postman  
 
 ---
 
-## Current Initiatives
+## Current Work
 
-- **LLM Application Development** — Building production applications powered by large language models, with a focus on retrieval-augmented generation and agentic workflows
-- **Model Fine-Tuning Research** — Experimenting with parameter-efficient fine-tuning methods (LoRA, QLoRA) for domain-specific AI applications
-- **AI-Native Full-Stack Products** — Designing and shipping complete applications where intelligence is a first-class feature, not an afterthought
-- **Open Source Contributions** — Publishing tools, experiments, and frameworks that advance the practice of applied AI engineering
+- LLM-powered applications with RAG and agent workflows  
+- Parameter-efficient fine-tuning (LoRA, QLoRA)  
+- AI-native full-stack systems  
+- Open-source AI engineering tools  
 
-**Currently deepening:** Multimodal Models · Reinforcement Learning from Human Feedback · Advanced Agent Architectures · Distributed ML Systems
+**Active Focus**  
+Multimodal Models · RLHF · Agent Architectures · Distributed ML  
 
 ---
 
-## Featured Projects
+## Projects
 
-> Full repository list available on [GitHub](https://github.com)
-
-| Category | Description |
-|----------|-------------|
-| LLM-Powered Applications | End-to-end products built on large language models with custom retrieval and agent logic |
-| AI Research Experiments | Fine-tuning runs, model evaluations, and applied ML research notebooks |
-| Full-Stack AI Products | Complete web applications with AI capabilities integrated at every layer |
-| Developer Tools | Utilities and frameworks for AI engineers building production systems |
-| Open Datasets & Benchmarks | Curated datasets and evaluation suites for applied NLP and vision tasks |
+| Area | Overview |
+|------|---------|
+| LLM Applications | Production systems with custom retrieval and reasoning |
+| AI Research | Experimental training, evaluation, benchmarking |
+| Full-Stack AI | End-to-end intelligent applications |
+| Developer Tools | AI engineering utilities and frameworks |
+| Datasets | Curated data and evaluation pipelines |
 
 ---
 
 ## GitHub Analytics
 
-![Leander's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true&count_private=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=default&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" />
+</p>
 
 ---
 
 ## Contact
 
-Open to collaborations, high-impact projects, and roles where the engineering is genuinely hard and the AI is genuinely real.
+Open to high-impact engineering work, advanced AI systems, and technically demanding environments.
 
-| Channel | Details |
-|---------|---------|
-| Email | your@email.com |
-| LinkedIn | linkedin.com/in/leanderkologwe |
-| GitHub | github.com/leanderkologwe |
-| Portfolio | yourportfolio.com |
+- Email: your@email.com  
+- LinkedIn: linkedin.com/in/leanderkologwe  
+- GitHub: github.com/leanderkologwe  
+- Portfolio: yourportfolio.com  
 
 ---
 
-*Built to solve real problems. Every repository here reflects that standard.*
+## Philosophy
+
+> Build systems that work in the real world.  
+> Intelligence is only valuable when it is deployed, reliable, and scalable.
