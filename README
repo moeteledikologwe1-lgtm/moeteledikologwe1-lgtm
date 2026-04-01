@@ -1,145 +1,192 @@
-# Leander Kologwe  
-### AI Engineer · Full-Stack Developer · First-Class Graduate
+<div align="center">
 
-<p align="left">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Leander%20Kologwe-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-LeKologwe-181717?style=for-the-badge&logo=github" /></a>
-  <a href="mailto:leander@example.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://example.com"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel" /></a>
-</p>
+# Leander Kologwe
+
+**AI Engineer · Full-Stack Developer · First-Class Honours**
+
+*Designing production-grade systems where intelligence and infrastructure are one discipline.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-moeteledikologwe1--lgtm-181717?style=flat-square&logo=github)](https://github.com/moeteledikologwe1-lgtm)
+[![Follow](https://img.shields.io/github/followers/moeteledikologwe1-lgtm?label=Follow&style=flat-square&logo=github)](https://github.com/moeteledikologwe1-lgtm?tab=followers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leander-kologwe)
+[![Email](https://img.shields.io/badge/Email-hello-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leander@example.com)
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=LLMs+%E2%80%A2+RAG+%E2%80%A2+Agents;Full-stack+%E2%80%A2+MLOps+%E2%80%A2+Shipping" alt="Animated tagline" />
+
+</div>
+
+---
+
+## At a glance
+
+```yaml
+name: Leander Kologwe
+role: AI Engineer / Full-Stack Developer
+education: BSc (Hons) Computer Science — First-Class Honours
+focus:
+  - LLM systems (RAG, agents, tool-calling, evaluation)
+  - Production ML & MLOps
+  - End-to-end product engineering
+interested_in: demanding technical problems, small high-trust teams, real-world impact
+github: moeteledikologwe1-lgtm
+```
 
 ---
 
 ## Profile
 
-AI Engineer and Full-Stack Developer focused on designing and deploying production-grade intelligent systems.
+First-Class graduate operating across **machine learning, distributed systems, and full-stack engineering** — from **model design and fine-tuning** to **scalable deployment** and **user-facing applications**.
 
-First-Class Honours graduate with a strong foundation across machine learning, distributed systems, and full-stack engineering. Operates across the full lifecycle — from model design and fine-tuning to scalable deployment and user-facing applications.
+Engineering is treated as a **single discipline**: models, APIs, and UX are not silos. The goal is **reliable systems** that survive traffic, drift, and time.
 
-This is a unified engineering discipline, not a hybrid skillset — building systems where intelligence and infrastructure are engineered together.
+| Strength | What it means in practice |
+|----------|---------------------------|
+| **AI/ML** | Depth in training, evaluation, retrieval, and inference patterns |
+| **Product** | Shipping vertical slices — not demos that stop at a notebook |
+| **Ops** | Monitoring, versioning, and cost-aware deployment |
 
-**Core Competencies**  
-AI/ML Engineering · LLM Systems · Full-Stack Development · MLOps · API Design · Agent Architectures
+**Core competencies:** AI/ML Engineering · LLM Systems · Full-Stack Development · MLOps · API Design · Agent Architectures
 
 ---
 
 ## Education
 
-| Degree | Institution | Result |
-|--------|------------|--------|
-| BSc (Hons) Computer Science / AI Engineering | *(Your University)* | First-Class Honours |
+| Qualification | Institution | Result |
+|---------------|-------------|--------|
+| BSc (Hons) Computer Science / AI Engineering | *Your University* | **First-Class Honours** |
 
 ---
 
 ## Expertise
 
-### Artificial Intelligence & Machine Learning
+<details>
+<summary><strong>Artificial Intelligence & Machine Learning</strong></summary>
 
-- **Deep Learning** — Neural network design, training, and optimization  
-- **LLMs** — Fine-tuning, RAG pipelines, prompt systems, evaluation  
-- **NLP Systems** — Semantic search, embeddings, classification  
-- **Computer Vision** — Detection, recognition, multimodal integration  
-- **AI Agents** — Tool-use systems, orchestration, autonomous workflows  
-- **MLOps** — Deployment pipelines, monitoring, inference optimization  
+- **Deep learning** — Architecture, training, and optimization  
+- **LLMs** — Fine-tuning, RAG, prompting, eval harnesses  
+- **NLP** — Embeddings, semantic search, classification  
+- **Computer vision** — Detection, recognition, multimodal stacks  
+- **Agents** — Tool use, orchestration, autonomous workflows  
+- **MLOps** — Pipelines, observability, inference efficiency  
 
-### Full-Stack Engineering
+</details>
 
-- **Backend** — REST/GraphQL APIs, authentication, scalable services  
-- **Frontend** — High-performance, responsive interfaces  
-- **Databases** — Relational & NoSQL design, query optimization  
-- **Cloud** — Containerization, CI/CD, distributed infrastructure  
-- **AI Integration** — End-to-end embedding of intelligence into products  
+<details>
+<summary><strong>Full-Stack Engineering</strong></summary>
 
----
+- **Backend** — REST/GraphQL, auth, reliable services  
+- **Frontend** — Fast, accessible, maintainable UIs  
+- **Data** — Relational & NoSQL modelling, performance  
+- **Cloud** — Containers, CI/CD, pragmatic infrastructure  
+- **AI integration** — Intelligence **in** the product, not beside it  
 
-## Focus Areas
-
-- **AI Engineering** — Training, fine-tuning, and deploying models  
-- **LLM Systems** — RAG, agents, tool-calling architectures  
-- **Full-Stack Systems** — End-to-end application ownership  
-- **MLOps** — Scalable, reliable production AI  
-- **Applied Research** — Model behavior, alignment, system performance  
-
-### Domain Applications
-
-- **FinTech** — Fraud detection, predictive analytics  
-- **HealthTech** — Clinical NLP, diagnostic systems  
-- **EdTech** — Adaptive learning, intelligent tutoring  
-- **Developer Tooling** — AI-assisted engineering systems  
+</details>
 
 ---
 
-## Technical Stack
+## Focus & domains
 
-**Languages**  
-Python · TypeScript · JavaScript · Java · C++ · SQL · Bash  
+- **AI engineering** — Training → deployment with measurable quality  
+- **LLM systems** — RAG, agents, structured tool use  
+- **Full-stack ownership** — One engineer, end-to-end accountability where it counts  
+- **Applied rigour** — Behaviour, alignment, latency, and cost under constraints  
 
-**AI/ML**  
-PyTorch · TensorFlow · Transformers · LangChain · LlamaIndex · scikit-learn · FAISS  
-
-**Backend & Frontend**  
-FastAPI · Node.js · Django · Express · React · Next.js · Tailwind  
-
-**Databases**  
-PostgreSQL · MongoDB · Redis · MySQL · Pinecone · Supabase  
-
-**Cloud & Infrastructure**  
-AWS · GCP · Docker · Kubernetes · GitHub Actions · Vercel  
-
-**Tooling**  
-Git · Linux · Jupyter · MLflow · Weights & Biases · Postman  
+**Application areas:** FinTech · HealthTech · EdTech · Developer tooling  
 
 ---
 
-## Current Work
+## Stack
 
-- LLM-powered applications with RAG and agent workflows  
-- Parameter-efficient fine-tuning (LoRA, QLoRA)  
-- AI-native full-stack systems  
-- Open-source AI engineering tools  
-
-**Active Focus**  
-Multimodal Models · RLHF · Agent Architectures · Distributed ML  
-
----
-
-## Projects
-
-| Area | Overview |
-|------|---------|
-| LLM Applications | Production systems with custom retrieval and reasoning |
-| AI Research | Experimental training, evaluation, benchmarking |
-| Full-Stack AI | End-to-end intelligent applications |
-| Developer Tools | AI engineering utilities and frameworks |
-| Datasets | Curated data and evaluation pipelines |
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
+<p align="left">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img alt="Node" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" />
-</p>
+**Languages:** Python · TypeScript · JavaScript · Java · C++ · SQL · Bash  
+
+**AI/ML:** PyTorch · TensorFlow · Transformers · LangChain · LlamaIndex · scikit-learn · FAISS  
+
+**Web:** FastAPI · Node.js · Django · Express · React · Next.js · Tailwind  
+
+**Data:** PostgreSQL · MongoDB · Redis · MySQL · Pinecone · Supabase  
+
+**Cloud & delivery:** AWS · GCP · Docker · Kubernetes · GitHub Actions · Vercel  
+
+**Tooling:** Git · Linux · Jupyter · MLflow · W&B · Postman  
+
+---
+
+## Now
+
+- LLM apps with **RAG** and **agent** workflows  
+- **LoRA / QLoRA** and parameter-efficient adaptation  
+- **AI-native** full-stack products  
+- Useful **open-source** tooling for other builders  
+
+**Reading deeper into:** multimodal models · RLHF · agent architectures · distributed ML  
+
+---
+
+## Projects (snapshot)
+
+| Track | What I build |
+|-------|----------------|
+| **LLM applications** | Retrieval + reasoning in production constraints |
+| **Research engineering** | Training runs, benchmarks, reproducibility |
+| **Full-stack AI** | Vertical slices from model to UI |
+| **Developer tools** | Utilities that speed up serious AI work |
+| **Data** | Datasets and evaluation pipelines you can trust |
+
+---
+
+## GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=moeteledikologwe1-lgtm&show_icons=true&theme=default&hide_border=true&count_private=true&hide_title=false&title_color=2563EB&icon_color=2563EB" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moeteledikologwe1-lgtm&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=moeteledikologwe1-lgtm&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="Streak" />
+
+<br />
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=moeteledikologwe1-lgtm&row=2&column=4&margin-w=8&margin-h=8&no-frame=true&theme=flat)](https://github.com/moeteledikologwe1-lgtm)
+
+</div>
 
 ---
 
 ## Contact
 
-Open to high-impact engineering work, advanced AI systems, and technically demanding environments.
+Open to **high-impact engineering**, **advanced AI systems**, and teams that care about **correctness and delivery**.
 
-- Email: your@email.com  
-- LinkedIn: linkedin.com/in/leanderkologwe  
-- GitHub: github.com/leanderkologwe  
-- Portfolio: yourportfolio.com  
+| Channel | Link |
+|---------|------|
+| **GitHub** | [github.com/moeteledikologwe1-lgtm](https://github.com/moeteledikologwe1-lgtm) |
+| **LinkedIn** | [linkedin.com/in/leander-kologwe](https://www.linkedin.com/in/leander-kologwe) |
+| **Email** | Replace with your address in the badge above |
 
 ---
 
 ## Philosophy
 
-> Build systems that work in the real world.  
-> Intelligence is only valuable when it is deployed, reliable, and scalable.
+> **Build systems that work in the real world.**  
+> Intelligence only earns its keep when it is **deployed**, **reliable**, and **scalable** — and when the humans operating it can still sleep at night.
+
+---
+
+<div align="center">
+
+<sub>Profile README · crafted for clarity · update placeholders (university, email) before pinning</sub>
+
+</div>
